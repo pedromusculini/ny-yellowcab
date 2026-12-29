@@ -24,6 +24,22 @@ def add_temporal(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+ROUTE_COLUMNS = ["pickup_longitude", "pickup_latitude", "dropoff_longitude", "dropoff_latitude"]
+
+
+def top_routes(df: pd.DataFrame, max_fare: float = 1000.0, n: int = 10) -> pd.DataFrame:
+    """Most expensive routes by average fare, ignoring impossible fares."""
+    keys = ["PULocationID", "DOLocationID"] if "PULocationID" in df.columns else ROUTE_COLUMNS
+    valid = df[(df["total_amount"] > 0) & (df["total_amount"] <= max_fare)]
+    return (
+        valid.groupby(keys)
+        .agg(avg_fare=("total_amount", "mean"), trip_count=("total_amount", "size"))
+        .sort_values("avg_fare", ascending=False)
+        .head(n)
+        .reset_index()
+    )
+
+
 def compute(df: pd.DataFrame) -> dict[str, pd.DataFrame]:
     outputs = {}
     if {"pickup_hour"}.issubset(df.columns):
@@ -54,6 +70,9 @@ def compute(df: pd.DataFrame) -> dict[str, pd.DataFrame]:
             avg_fare=("total_amount", "mean"),
             median_fare=("total_amount", "median")
         ).reset_index()
+    has_route = "PULocationID" in df.columns or set(ROUTE_COLUMNS).issubset(df.columns)
+    if has_route and "total_amount" in df.columns:
+        outputs["expensive_routes"] = top_routes(df)
     return outputs
 
 

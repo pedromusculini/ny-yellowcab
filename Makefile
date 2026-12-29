@@ -44,7 +44,7 @@ validate:
 	fi
 
 test:
-	pytest -q || true
+	pytest -q
 
 split:
 	@if [ -f $(CURATED) ]; then \
