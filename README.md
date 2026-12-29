@@ -105,9 +105,11 @@ Outputs
 ## Power BI Report
 
 Open `powerbi/ny-yellowcab.pbix` in Power BI Desktop. The report includes:
-- Trip volume trends by hour/day/month
-- Revenue patterns with calendar context
-- Distance-based analysis via buckets and weekday breakdowns
+- Total trips and total revenue
+- Trips by pickup hour
+- Revenue by month
+
+Data sources point to a local folder: to refresh, update the file paths in Power Query to your clone.
 
 Model Inputs
 - Fact-like CSVs in `docs/`
