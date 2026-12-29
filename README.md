@@ -6,9 +6,9 @@
 
 Turn raw NYC Yellow Taxi trip data into curated, validated analytics with reproducible Python pipelines and a polished Power BI report. This repository is engineered for real‑world workflows: quality rules, automated aggregations, tests, CI, and clear documentation.
 
-![Power BI Overview](powerbi/printpowerbi.png)
+![Trips per hour and revenue per month](docs/overview.svg)
 
-— a ready‑to‑open report showcasing trips, revenue, and temporal patterns.
+Chart generated from the CSVs in `docs/` by `scripts/make_overview.py`.
 
 ## Quick Links
 
@@ -62,7 +62,6 @@ Turn raw NYC Yellow Taxi trip data into curated, validated analytics with reprod
 	- `dim_date.csv`, `dim_hour.csv`, `dim_weekday.csv`, `dim_distance_bucket.csv`
 - `powerbi/`
 	- `ny-yellowcab.pbix` (Power BI report)
-	- `printpowerbi.png` (screenshot used above)
 - Tooling & CI
 	- `.github/workflows/ci.yml`, `.pre-commit-config.yaml`, `.editorconfig`, `Makefile`, `pyproject.toml`, `requirements.txt`, `.gitattributes`
 

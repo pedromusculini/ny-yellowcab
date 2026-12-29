@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="Segoe UI, Arial, sans-serif" fill="#1f2937">
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="40" y="36" font-size="22" font-weight="bold">NYC Yellow Taxi: 46.9M trips, US$ 726M revenue</text>
+<text x="40" y="76" font-size="18" font-weight="bold">Trips by pickup hour (millions)</text>
+<rect x="45.5" y="188.6" width="25.7" height="107.4" fill="#2a6fb0"/>
+<text x="58.3" y="183.6" font-size="11" text-anchor="middle">1.7</text>
+<text x="58.3" y="312" font-size="12" text-anchor="middle">0</text>
+<rect x="82.2" y="217.0" width="25.7" height="79.0" fill="#2a6fb0"/>
+<text x="95.0" y="212.0" font-size="11" text-anchor="middle">1.2</text>
+<text x="95.0" y="312" font-size="12" text-anchor="middle">1</text>
+<rect x="118.8" y="237.9" width="25.7" height="58.1" fill="#2a6fb0"/>
+<text x="131.7" y="232.9" font-size="11" text-anchor="middle">0.9</text>
+<text x="131.7" y="312" font-size="12" text-anchor="middle">2</text>
+<rect x="155.5" y="252.5" width="25.7" height="43.5" fill="#2a6fb0"/>
+<text x="168.3" y="247.5" font-size="11" text-anchor="middle">0.7</text>
+<text x="168.3" y="312" font-size="12" text-anchor="middle">3</text>
+<rect x="192.2" y="263.7" width="25.7" height="32.3" fill="#2a6fb0"/>
+<text x="205.0" y="258.7" font-size="11" text-anchor="middle">0.5</text>
+<text x="205.0" y="312" font-size="12" text-anchor="middle">4</text>
+<rect x="228.8" y="266.0" width="25.7" height="30.0" fill="#2a6fb0"/>
+<text x="241.7" y="261.0" font-size="11" text-anchor="middle">0.5</text>
+<text x="241.7" y="312" font-size="12" text-anchor="middle">5</text>
+<rect x="265.5" y="230.5" width="25.7" height="65.5" fill="#2a6fb0"/>
+<text x="278.3" y="225.5" font-size="11" text-anchor="middle">1.0</text>
+<text x="278.3" y="312" font-size="12" text-anchor="middle">6</text>
+<rect x="302.2" y="184.3" width="25.7" height="111.7" fill="#2a6fb0"/>
+<text x="315.0" y="179.3" font-size="11" text-anchor="middle">1.7</text>
+<text x="315.0" y="312" font-size="12" text-anchor="middle">7</text>
+<rect x="338.8" y="158.8" width="25.7" height="137.2" fill="#2a6fb0"/>
+<text x="351.7" y="153.8" font-size="11" text-anchor="middle">2.1</text>
+<text x="351.7" y="312" font-size="12" text-anchor="middle">8</text>
+<rect x="375.5" y="157.7" width="25.7" height="138.3" fill="#2a6fb0"/>
+<text x="388.3" y="152.7" font-size="11" text-anchor="middle">2.2</text>
+<text x="388.3" y="312" font-size="12" text-anchor="middle">9</text>
+<rect x="412.2" y="161.9" width="25.7" height="134.1" fill="#2a6fb0"/>
+<text x="425.0" y="156.9" font-size="11" text-anchor="middle">2.1</text>
+<text x="425.0" y="312" font-size="12" text-anchor="middle">10</text>
+<rect x="448.8" y="156.6" width="25.7" height="139.4" fill="#2a6fb0"/>
+<text x="461.7" y="151.6" font-size="11" text-anchor="middle">2.2</text>
+<text x="461.7" y="312" font-size="12" text-anchor="middle">11</text>
+<rect x="485.5" y="147.9" width="25.7" height="148.1" fill="#2a6fb0"/>
+<text x="498.3" y="142.9" font-size="11" text-anchor="middle">2.3</text>
+<text x="498.3" y="312" font-size="12" text-anchor="middle">12</text>
+<rect x="522.2" y="148.1" width="25.7" height="147.9" fill="#2a6fb0"/>
+<text x="535.0" y="143.1" font-size="11" text-anchor="middle">2.3</text>
+<text x="535.0" y="312" font-size="12" text-anchor="middle">13</text>
+<rect x="558.8" y="141.7" width="25.7" height="154.3" fill="#2a6fb0"/>
+<text x="571.7" y="136.7" font-size="11" text-anchor="middle">2.4</text>
+<text x="571.7" y="312" font-size="12" text-anchor="middle">14</text>
+<rect x="595.5" y="144.1" width="25.7" height="151.9" fill="#2a6fb0"/>
+<text x="608.3" y="139.1" font-size="11" text-anchor="middle">2.4</text>
+<text x="608.3" y="312" font-size="12" text-anchor="middle">15</text>
+<rect x="632.2" y="159.1" width="25.7" height="136.9" fill="#2a6fb0"/>
+<text x="645.0" y="154.1" font-size="11" text-anchor="middle">2.1</text>
+<text x="645.0" y="312" font-size="12" text-anchor="middle">16</text>
+<rect x="668.8" y="135.6" width="25.7" height="160.4" fill="#2a6fb0"/>
+<text x="681.7" y="130.6" font-size="11" text-anchor="middle">2.5</text>
+<text x="681.7" y="312" font-size="12" text-anchor="middle">17</text>
+<rect x="705.5" y="106.0" width="25.7" height="190.0" fill="#2a6fb0"/>
+<text x="718.3" y="101.0" font-size="11" text-anchor="middle">3.0</text>
+<text x="718.3" y="312" font-size="12" text-anchor="middle">18</text>
+<rect x="742.2" y="106.5" width="25.7" height="189.5" fill="#2a6fb0"/>
+<text x="755.0" y="101.5" font-size="11" text-anchor="middle">3.0</text>
+<text x="755.0" y="312" font-size="12" text-anchor="middle">19</text>
+<rect x="778.8" y="121.1" width="25.7" height="174.9" fill="#2a6fb0"/>
+<text x="791.7" y="116.1" font-size="11" text-anchor="middle">2.7</text>
+<text x="791.7" y="312" font-size="12" text-anchor="middle">20</text>
+<rect x="815.5" y="125.2" width="25.7" height="170.8" fill="#2a6fb0"/>
+<text x="828.3" y="120.2" font-size="11" text-anchor="middle">2.7</text>
+<text x="828.3" y="312" font-size="12" text-anchor="middle">21</text>
+<rect x="852.2" y="132.8" width="25.7" height="163.2" fill="#2a6fb0"/>
+<text x="865.0" y="127.8" font-size="11" text-anchor="middle">2.5</text>
+<text x="865.0" y="312" font-size="12" text-anchor="middle">22</text>
+<rect x="888.8" y="157.4" width="25.7" height="138.6" fill="#2a6fb0"/>
+<text x="901.7" y="152.4" font-size="11" text-anchor="middle">2.2</text>
+<text x="901.7" y="312" font-size="12" text-anchor="middle">23</text>
+<text x="40" y="350" font-size="18" font-weight="bold">Revenue by month (US$ millions)</text>
+<rect x="73.0" y="382.5" width="154.0" height="187.5" fill="#2a6fb0"/>
+<text x="150.0" y="377.5" font-size="11" text-anchor="middle">190</text>
+<text x="150.0" y="586" font-size="12" text-anchor="middle">2015-01</text>
+<rect x="293.0" y="404.2" width="154.0" height="165.8" fill="#2a6fb0"/>
+<text x="370.0" y="399.2" font-size="11" text-anchor="middle">168</text>
+<text x="370.0" y="586" font-size="12" text-anchor="middle">2016-01</text>
+<rect x="513.0" y="397.6" width="154.0" height="172.4" fill="#2a6fb0"/>
+<text x="590.0" y="392.6" font-size="11" text-anchor="middle">175</text>
+<text x="590.0" y="586" font-size="12" text-anchor="middle">2016-02</text>
+<rect x="733.0" y="380.0" width="154.0" height="190.0" fill="#2a6fb0"/>
+<text x="810.0" y="375.0" font-size="11" text-anchor="middle">193</text>
+<text x="810.0" y="586" font-size="12" text-anchor="middle">2016-03</text>
+</svg>
